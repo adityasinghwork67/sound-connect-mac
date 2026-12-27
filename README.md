@@ -51,6 +51,12 @@ swift build
 swift run
 ```
 
+## Install to `/Applications` (with App Icon)
+```bash
+./scripts/install_app.sh
+```
+This builds a Release binary, bundles `Resources/AppIcon.icns`, and installs **`/Applications/Sound Connect for Sony.app`** (menu-bar app via `LSUIElement = true`). To start it automatically when you log in, add it under **System Settings → General → Login Items**.
+
 You can also open `Package.swift` directly in Xcode.
 
 ## Feedback & Contact
